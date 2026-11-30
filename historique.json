@@ -1,5 +1,18 @@
 [
     {
+        "Date_MAJ": "30/11/2026",
+        "Heure_MAJ": "11:00:09",
+        "Date_LME": "27/11/2026",
+        "LME": 12311.5,
+        "Date_EURUSD": "27/11/2026",
+        "EURUSD": 1.0964,
+        "Date_GIRM": "26/11/2026",
+        "GIRM": 1137.3,
+        "Date_BMC": "26/11/2026",
+        "BMC": 1239.51,
+        "STATUT": "DATES DIFFERENTES"
+    },
+    {
         "Date_MAJ": "27/11/2026",
         "Heure_MAJ": "11:00:03",
         "Date_LME": "26/11/2026",
@@ -765,18 +778,5 @@
         "Date_BMC": "03/09/2026",
         "BMC": 1389.89,
         "STATUT": "OK"
-    },
-    {
-        "Date_MAJ": "03/09/2026",
-        "Heure_MAJ": "18:57:18",
-        "Date_LME": "02/09/2026",
-        "LME": 14355.0,
-        "Date_EURUSD": "03/09/2026",
-        "EURUSD": 1.1612,
-        "Date_GIRM": "02/09/2026",
-        "GIRM": 1280.2,
-        "Date_BMC": "02/09/2026",
-        "BMC": 1393.69,
-        "STATUT": "DATES DIFFERENTES"
     }
 ]
